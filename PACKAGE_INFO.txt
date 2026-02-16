@@ -1,0 +1,12 @@
+Package: g1-wyze-mac-portable-20260214-185207
+Created: 2026-02-14 18:52:07 -0400
+Includes secrets: yes
+Includes archive clips: no
+
+Setup on target Mac:
+  cd g1-wyze-mac-portable-20260214-185207
+  ./setup_mac.sh
+
+Run once:
+  source .venv/bin/activate
+  python wyze_pixel_sync.py --env-file .env

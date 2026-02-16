@@ -1,0 +1,9 @@
+.env
+.venv/
+__pycache__/
+data/
+logs/
+output/
+tmp/
+*.pyc
+*.sqlite3
